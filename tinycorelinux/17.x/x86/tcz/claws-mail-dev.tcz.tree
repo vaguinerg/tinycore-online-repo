@@ -139,8 +139,7 @@ claws-mail-dev.tcz
                libffi.tcz
                libtasn1.tcz
             libidn2.tcz
-               libunistring.tcz
-               ncursesw.tcz
+               libunistring1.tcz
             libzstd.tcz
          cyrus-sasl.tcz
             openssl.tcz
@@ -923,8 +922,7 @@ claws-mail-dev.tcz
                      libffi.tcz
                      libtasn1.tcz
                   libidn2.tcz
-                     libunistring.tcz
-                     ncursesw.tcz
+                     libunistring1.tcz
             dbus.tcz
                expat2.tcz
             cups-filters.tcz
@@ -966,8 +964,7 @@ claws-mail-dev.tcz
                         libffi.tcz
                         libtasn1.tcz
                      libidn2.tcz
-                        libunistring.tcz
-                        ncursesw.tcz
+                        libunistring1.tcz
                Xorg-fonts.tcz
          avahi-dev.tcz
             avahi.tcz
@@ -1023,8 +1020,7 @@ claws-mail-dev.tcz
                   libffi.tcz
                   libtasn1.tcz
                libidn2.tcz
-                  libunistring.tcz
-                  ncursesw.tcz
+                  libunistring1.tcz
             nettle3-dev.tcz
             p11-kit-dev.tcz
                p11-kit.tcz
@@ -1033,15 +1029,13 @@ claws-mail-dev.tcz
                libffi-dev.tcz
                   libffi.tcz
                libtasn1-dev.tcz
-                  libtasn1.tcz
+                  libtasn1-bin.tcz
+                     libtasn1.tcz
             libidn2-dev.tcz
                libidn2.tcz
-                  libunistring.tcz
-                  ncursesw.tcz
-               libunistring-dev.tcz
-                  libunistring.tcz
-               ncursesw-dev.tcz
-                  ncursesw.tcz
+                  libunistring1.tcz
+               libunistring1-dev.tcz
+                  libunistring1.tcz
       libXinerama-dev.tcz
          libXinerama.tcz
             libXext.tcz
@@ -1275,8 +1269,7 @@ claws-mail-dev.tcz
                libffi.tcz
                libtasn1.tcz
             libidn2.tcz
-               libunistring.tcz
-               ncursesw.tcz
+               libunistring1.tcz
             libzstd.tcz
          cyrus-sasl.tcz
             openssl.tcz
@@ -1298,8 +1291,7 @@ claws-mail-dev.tcz
                libffi.tcz
                libtasn1.tcz
             libidn2.tcz
-               libunistring.tcz
-               ncursesw.tcz
+               libunistring1.tcz
             libzstd.tcz
          nettle39-dev.tcz
             nettle39.tcz
@@ -1313,15 +1305,13 @@ claws-mail-dev.tcz
             libffi-dev.tcz
                libffi.tcz
             libtasn1-dev.tcz
-               libtasn1.tcz
+               libtasn1-bin.tcz
+                  libtasn1.tcz
          libidn2-dev.tcz
             libidn2.tcz
-               libunistring.tcz
-               ncursesw.tcz
-            libunistring-dev.tcz
-               libunistring.tcz
-            ncursesw-dev.tcz
-               ncursesw.tcz
+               libunistring1.tcz
+            libunistring1-dev.tcz
+               libunistring1.tcz
          zstd-dev.tcz
             zstd.tcz
                libzstd.tcz
@@ -2172,8 +2162,7 @@ claws-mail-dev.tcz
             sqlite3.tcz
             libpsl.tcz
                libidn2.tcz
-                  libunistring.tcz
-                  ncursesw.tcz
+                  libunistring1.tcz
          glib-networking.tcz
             glib2.tcz
                libffi.tcz
@@ -2185,8 +2174,7 @@ claws-mail-dev.tcz
                   libffi.tcz
                   libtasn1.tcz
                libidn2.tcz
-                  libunistring.tcz
-                  ncursesw.tcz
+                  libunistring1.tcz
                libzstd.tcz
             openssl.tcz
                gcc_libs.tcz
@@ -2200,8 +2188,7 @@ claws-mail-dev.tcz
             sqlite3.tcz
             libpsl.tcz
                libidn2.tcz
-                  libunistring.tcz
-                  ncursesw.tcz
+                  libunistring1.tcz
          glib2-dev.tcz
             glib2-python.tcz
                glib2.tcz
@@ -2272,16 +2259,12 @@ claws-mail-dev.tcz
          libpsl-dev.tcz
             libpsl.tcz
                libidn2.tcz
-                  libunistring.tcz
-                  ncursesw.tcz
+                  libunistring1.tcz
             libidn2-dev.tcz
                libidn2.tcz
-                  libunistring.tcz
-                  ncursesw.tcz
-               libunistring-dev.tcz
-                  libunistring.tcz
-               ncursesw-dev.tcz
-                  ncursesw.tcz
+                  libunistring1.tcz
+               libunistring1-dev.tcz
+                  libunistring1.tcz
    libarchive3-dev.tcz
       libarchive3.tcz
          nettle3.tcz
@@ -2351,7 +2334,8 @@ claws-mail-dev.tcz
       gpgme.tcz
          libgpg-error.tcz
       libgpg-error-dev.tcz
-         libgpg-error.tcz
+         libgpg-error-bin.tcz
+            libgpg-error.tcz
    libical3-dev.tcz
       libical3.tcz
          icu70.tcz

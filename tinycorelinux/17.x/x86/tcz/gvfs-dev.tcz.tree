@@ -269,8 +269,7 @@ gvfs-dev.tcz
          sqlite3.tcz
          libpsl.tcz
             libidn2.tcz
-               libunistring.tcz
-               ncursesw.tcz
+               libunistring1.tcz
       samba3.tcz
          samba3-libs.tcz
          libcups.tcz
@@ -288,8 +287,7 @@ gvfs-dev.tcz
                   libffi.tcz
                   libtasn1.tcz
                libidn2.tcz
-                  libunistring.tcz
-                  ncursesw.tcz
+                  libunistring1.tcz
          popt.tcz
          acl.tcz
             attr.tcz
@@ -1451,8 +1449,7 @@ gvfs-dev.tcz
                         sqlite3.tcz
                         libpsl.tcz
                            libidn2.tcz
-                              libunistring.tcz
-                              ncursesw.tcz
+                              libunistring1.tcz
                      glib-networking.tcz
                         glib2.tcz
                            libffi.tcz
@@ -1464,8 +1461,7 @@ gvfs-dev.tcz
                               libffi.tcz
                               libtasn1.tcz
                            libidn2.tcz
-                              libunistring.tcz
-                              ncursesw.tcz
+                              libunistring1.tcz
                            libzstd.tcz
                         openssl.tcz
                            gcc_libs.tcz
@@ -1480,8 +1476,7 @@ gvfs-dev.tcz
                         sqlite3.tcz
                         libpsl.tcz
                            libidn2.tcz
-                              libunistring.tcz
-                              ncursesw.tcz
+                              libunistring1.tcz
                      glib-networking.tcz
                         glib2.tcz
                            libffi.tcz
@@ -1493,8 +1488,7 @@ gvfs-dev.tcz
                               libffi.tcz
                               libtasn1.tcz
                            libidn2.tcz
-                              libunistring.tcz
-                              ncursesw.tcz
+                              libunistring1.tcz
                            libzstd.tcz
                         openssl.tcz
                            gcc_libs.tcz
@@ -1508,8 +1502,7 @@ gvfs-dev.tcz
                         sqlite3.tcz
                         libpsl.tcz
                            libidn2.tcz
-                              libunistring.tcz
-                              ncursesw.tcz
+                              libunistring1.tcz
                      glib2-dev.tcz
                         glib2-python.tcz
                            glib2.tcz
@@ -1580,16 +1573,12 @@ gvfs-dev.tcz
                      libpsl-dev.tcz
                         libpsl.tcz
                            libidn2.tcz
-                              libunistring.tcz
-                              ncursesw.tcz
+                              libunistring1.tcz
                         libidn2-dev.tcz
                            libidn2.tcz
-                              libunistring.tcz
-                              ncursesw.tcz
-                           libunistring-dev.tcz
-                              libunistring.tcz
-                           ncursesw-dev.tcz
-                              ncursesw.tcz
+                              libunistring1.tcz
+                           libunistring1-dev.tcz
+                              libunistring1.tcz
             json-glib-dev.tcz
                json-glib.tcz
                   glib2.tcz
@@ -2969,14 +2958,18 @@ gvfs-dev.tcz
             libffi-dev.tcz
                libffi.tcz
             libtasn1-dev.tcz
-               libtasn1.tcz
+               libtasn1-bin.tcz
+                  libtasn1.tcz
          libgcrypt-dev.tcz
-            libgcrypt.tcz
-               libgpg-error.tcz
+            libgcrypt-bin.tcz
+               libgcrypt.tcz
+                  libgpg-error.tcz
             libgpg-error-dev.tcz
-               libgpg-error.tcz
+               libgpg-error-bin.tcz
+                  libgpg-error.tcz
          libtasn1-dev.tcz
-            libtasn1.tcz
+            libtasn1-bin.tcz
+               libtasn1.tcz
          p11-kit-dev.tcz
             p11-kit.tcz
                libffi.tcz
@@ -2984,7 +2977,8 @@ gvfs-dev.tcz
             libffi-dev.tcz
                libffi.tcz
             libtasn1-dev.tcz
-               libtasn1.tcz
+               libtasn1-bin.tcz
+                  libtasn1.tcz
          gnutls3.6-dev.tcz
             gnutls3.6.tcz
                nettle3.tcz
@@ -2993,8 +2987,7 @@ gvfs-dev.tcz
                   libffi.tcz
                   libtasn1.tcz
                libidn2.tcz
-                  libunistring.tcz
-                  ncursesw.tcz
+                  libunistring1.tcz
             nettle3-dev.tcz
             p11-kit-dev.tcz
                p11-kit.tcz
@@ -3003,15 +2996,13 @@ gvfs-dev.tcz
                libffi-dev.tcz
                   libffi.tcz
                libtasn1-dev.tcz
-                  libtasn1.tcz
+                  libtasn1-bin.tcz
+                     libtasn1.tcz
             libidn2-dev.tcz
                libidn2.tcz
-                  libunistring.tcz
-                  ncursesw.tcz
-               libunistring-dev.tcz
-                  libunistring.tcz
-               ncursesw-dev.tcz
-                  ncursesw.tcz
+                  libunistring1.tcz
+               libunistring1-dev.tcz
+                  libunistring1.tcz
    libarchive3-dev.tcz
       libarchive3.tcz
          nettle3.tcz
@@ -3085,10 +3076,12 @@ gvfs-dev.tcz
             libffi.tcz
             pcre21042.tcz
       libgcrypt-dev.tcz
-         libgcrypt.tcz
-            libgpg-error.tcz
+         libgcrypt-bin.tcz
+            libgcrypt.tcz
+               libgpg-error.tcz
          libgpg-error-dev.tcz
-            libgpg-error.tcz
+            libgpg-error-bin.tcz
+               libgpg-error.tcz
       glib2-dev.tcz
          glib2-python.tcz
             glib2.tcz
@@ -3128,8 +3121,7 @@ gvfs-dev.tcz
          sqlite3.tcz
          libpsl.tcz
             libidn2.tcz
-               libunistring.tcz
-               ncursesw.tcz
+               libunistring1.tcz
       glib2-dev.tcz
          glib2-python.tcz
             glib2.tcz
@@ -3200,16 +3192,12 @@ gvfs-dev.tcz
       libpsl-dev.tcz
          libpsl.tcz
             libidn2.tcz
-               libunistring.tcz
-               ncursesw.tcz
+               libunistring1.tcz
          libidn2-dev.tcz
             libidn2.tcz
-               libunistring.tcz
-               ncursesw.tcz
-            libunistring-dev.tcz
-               libunistring.tcz
-            ncursesw-dev.tcz
-               ncursesw.tcz
+               libunistring1.tcz
+            libunistring1-dev.tcz
+               libunistring1.tcz
    samba3-dev.tcz
       samba3.tcz
          samba3-libs.tcz
@@ -3228,8 +3216,7 @@ gvfs-dev.tcz
                   libffi.tcz
                   libtasn1.tcz
                libidn2.tcz
-                  libunistring.tcz
-                  ncursesw.tcz
+                  libunistring1.tcz
          popt.tcz
          acl.tcz
             attr.tcz
@@ -3250,8 +3237,7 @@ gvfs-dev.tcz
                      libffi.tcz
                      libtasn1.tcz
                   libidn2.tcz
-                     libunistring.tcz
-                     ncursesw.tcz
+                     libunistring1.tcz
             dbus.tcz
                expat2.tcz
             cups-filters.tcz
@@ -3293,8 +3279,7 @@ gvfs-dev.tcz
                         libffi.tcz
                         libtasn1.tcz
                      libidn2.tcz
-                        libunistring.tcz
-                        ncursesw.tcz
+                        libunistring1.tcz
                Xorg-fonts.tcz
          avahi-dev.tcz
             avahi.tcz
@@ -3350,8 +3335,7 @@ gvfs-dev.tcz
                   libffi.tcz
                   libtasn1.tcz
                libidn2.tcz
-                  libunistring.tcz
-                  ncursesw.tcz
+                  libunistring1.tcz
             nettle3-dev.tcz
             p11-kit-dev.tcz
                p11-kit.tcz
@@ -3360,15 +3344,13 @@ gvfs-dev.tcz
                libffi-dev.tcz
                   libffi.tcz
                libtasn1-dev.tcz
-                  libtasn1.tcz
+                  libtasn1-bin.tcz
+                     libtasn1.tcz
             libidn2-dev.tcz
                libidn2.tcz
-                  libunistring.tcz
-                  ncursesw.tcz
-               libunistring-dev.tcz
-                  libunistring.tcz
-               ncursesw-dev.tcz
-                  ncursesw.tcz
+                  libunistring1.tcz
+               libunistring1-dev.tcz
+                  libunistring1.tcz
       popt-dev.tcz
          popt.tcz
    libgphoto2-dev.tcz

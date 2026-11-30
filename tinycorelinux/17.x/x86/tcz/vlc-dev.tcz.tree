@@ -468,8 +468,7 @@ vlc-dev.tcz
                      libffi.tcz
                      libtasn1.tcz
                   libidn2.tcz
-                     libunistring.tcz
-                     ncursesw.tcz
+                     libunistring1.tcz
             libavresample4.tcz
                libavutil4.tcz
                   libva2.tcz
@@ -876,8 +875,7 @@ vlc-dev.tcz
                         libffi.tcz
                         libtasn1.tcz
                      libidn2.tcz
-                        libunistring.tcz
-                        ncursesw.tcz
+                        libunistring1.tcz
             qt-5.x-xml.tcz
                qt-5.x-base.tcz
                   openssl-1.1.1.tcz
@@ -1314,8 +1312,7 @@ vlc-dev.tcz
                      libffi.tcz
                      libtasn1.tcz
                   libidn2.tcz
-                     libunistring.tcz
-                     ncursesw.tcz
+                     libunistring1.tcz
             dbus.tcz
                expat2.tcz
             cups-filters.tcz
@@ -1357,8 +1354,7 @@ vlc-dev.tcz
                         libffi.tcz
                         libtasn1.tcz
                      libidn2.tcz
-                        libunistring.tcz
-                        ncursesw.tcz
+                        libunistring1.tcz
                Xorg-fonts.tcz
          avahi-dev.tcz
             avahi.tcz
@@ -1414,8 +1410,7 @@ vlc-dev.tcz
                   libffi.tcz
                   libtasn1.tcz
                libidn2.tcz
-                  libunistring.tcz
-                  ncursesw.tcz
+                  libunistring1.tcz
             nettle3-dev.tcz
             p11-kit-dev.tcz
                p11-kit.tcz
@@ -1424,15 +1419,13 @@ vlc-dev.tcz
                libffi-dev.tcz
                   libffi.tcz
                libtasn1-dev.tcz
-                  libtasn1.tcz
+                  libtasn1-bin.tcz
+                     libtasn1.tcz
             libidn2-dev.tcz
                libidn2.tcz
-                  libunistring.tcz
-                  ncursesw.tcz
-               libunistring-dev.tcz
-                  libunistring.tcz
-               ncursesw-dev.tcz
-                  ncursesw.tcz
+                  libunistring1.tcz
+               libunistring1-dev.tcz
+                  libunistring1.tcz
       gst-plugins-base-dev.tcz
          gst-plugins-base.tcz
             gstreamer.tcz
@@ -3633,8 +3626,7 @@ vlc-dev.tcz
                         sqlite3.tcz
                         libpsl.tcz
                            libidn2.tcz
-                              libunistring.tcz
-                              ncursesw.tcz
+                              libunistring1.tcz
                      glib-networking.tcz
                         glib2.tcz
                            libffi.tcz
@@ -3646,8 +3638,7 @@ vlc-dev.tcz
                               libffi.tcz
                               libtasn1.tcz
                            libidn2.tcz
-                              libunistring.tcz
-                              ncursesw.tcz
+                              libunistring1.tcz
                            libzstd.tcz
                         openssl.tcz
                            gcc_libs.tcz
@@ -3662,8 +3653,7 @@ vlc-dev.tcz
                         sqlite3.tcz
                         libpsl.tcz
                            libidn2.tcz
-                              libunistring.tcz
-                              ncursesw.tcz
+                              libunistring1.tcz
                      glib-networking.tcz
                         glib2.tcz
                            libffi.tcz
@@ -3675,8 +3665,7 @@ vlc-dev.tcz
                               libffi.tcz
                               libtasn1.tcz
                            libidn2.tcz
-                              libunistring.tcz
-                              ncursesw.tcz
+                              libunistring1.tcz
                            libzstd.tcz
                         openssl.tcz
                            gcc_libs.tcz
@@ -3690,8 +3679,7 @@ vlc-dev.tcz
                         sqlite3.tcz
                         libpsl.tcz
                            libidn2.tcz
-                              libunistring.tcz
-                              ncursesw.tcz
+                              libunistring1.tcz
                      glib2-dev.tcz
                         glib2-python.tcz
                            glib2.tcz
@@ -3762,16 +3750,12 @@ vlc-dev.tcz
                      libpsl-dev.tcz
                         libpsl.tcz
                            libidn2.tcz
-                              libunistring.tcz
-                              ncursesw.tcz
+                              libunistring1.tcz
                         libidn2-dev.tcz
                            libidn2.tcz
-                              libunistring.tcz
-                              ncursesw.tcz
-                           libunistring-dev.tcz
-                              libunistring.tcz
-                           ncursesw-dev.tcz
-                              ncursesw.tcz
+                              libunistring1.tcz
+                           libunistring1-dev.tcz
+                              libunistring1.tcz
             json-glib-dev.tcz
                json-glib.tcz
                   glib2.tcz
@@ -8102,10 +8086,12 @@ vlc-dev.tcz
    libmad-dev.tcz
       libmad.tcz
    libgcrypt-dev.tcz
-      libgcrypt.tcz
-         libgpg-error.tcz
+      libgcrypt-bin.tcz
+         libgcrypt.tcz
+            libgpg-error.tcz
       libgpg-error-dev.tcz
-         libgpg-error.tcz
+         libgpg-error-bin.tcz
+            libgpg-error.tcz
    libdvdnav-dev.tcz
       libdvdnav.tcz
          libdvdread.tcz
@@ -8310,8 +8296,7 @@ vlc-dev.tcz
                         libffi.tcz
                         libtasn1.tcz
                      libidn2.tcz
-                        libunistring.tcz
-                        ncursesw.tcz
+                        libunistring1.tcz
                libavresample4.tcz
                   libavutil4.tcz
                      libva2.tcz
@@ -9662,8 +9647,7 @@ vlc-dev.tcz
                         sqlite3.tcz
                         libpsl.tcz
                            libidn2.tcz
-                              libunistring.tcz
-                              ncursesw.tcz
+                              libunistring1.tcz
                      glib-networking.tcz
                         glib2.tcz
                            libffi.tcz
@@ -9675,8 +9659,7 @@ vlc-dev.tcz
                               libffi.tcz
                               libtasn1.tcz
                            libidn2.tcz
-                              libunistring.tcz
-                              ncursesw.tcz
+                              libunistring1.tcz
                            libzstd.tcz
                         openssl.tcz
                            gcc_libs.tcz
@@ -9691,8 +9674,7 @@ vlc-dev.tcz
                         sqlite3.tcz
                         libpsl.tcz
                            libidn2.tcz
-                              libunistring.tcz
-                              ncursesw.tcz
+                              libunistring1.tcz
                      glib-networking.tcz
                         glib2.tcz
                            libffi.tcz
@@ -9704,8 +9686,7 @@ vlc-dev.tcz
                               libffi.tcz
                               libtasn1.tcz
                            libidn2.tcz
-                              libunistring.tcz
-                              ncursesw.tcz
+                              libunistring1.tcz
                            libzstd.tcz
                         openssl.tcz
                            gcc_libs.tcz
@@ -9719,8 +9700,7 @@ vlc-dev.tcz
                         sqlite3.tcz
                         libpsl.tcz
                            libidn2.tcz
-                              libunistring.tcz
-                              ncursesw.tcz
+                              libunistring1.tcz
                      glib2-dev.tcz
                         glib2-python.tcz
                            glib2.tcz
@@ -9791,16 +9771,12 @@ vlc-dev.tcz
                      libpsl-dev.tcz
                         libpsl.tcz
                            libidn2.tcz
-                              libunistring.tcz
-                              ncursesw.tcz
+                              libunistring1.tcz
                         libidn2-dev.tcz
                            libidn2.tcz
-                              libunistring.tcz
-                              ncursesw.tcz
-                           libunistring-dev.tcz
-                              libunistring.tcz
-                           ncursesw-dev.tcz
-                              ncursesw.tcz
+                              libunistring1.tcz
+                           libunistring1-dev.tcz
+                              libunistring1.tcz
             json-glib-dev.tcz
                json-glib.tcz
                   glib2.tcz
@@ -12832,8 +12808,7 @@ vlc-dev.tcz
                libffi.tcz
                libtasn1.tcz
             libidn2.tcz
-               libunistring.tcz
-               ncursesw.tcz
+               libunistring1.tcz
          nettle3-dev.tcz
          p11-kit-dev.tcz
             p11-kit.tcz
@@ -12842,15 +12817,13 @@ vlc-dev.tcz
             libffi-dev.tcz
                libffi.tcz
             libtasn1-dev.tcz
-               libtasn1.tcz
+               libtasn1-bin.tcz
+                  libtasn1.tcz
          libidn2-dev.tcz
             libidn2.tcz
-               libunistring.tcz
-               ncursesw.tcz
-            libunistring-dev.tcz
-               libunistring.tcz
-            ncursesw-dev.tcz
-               ncursesw.tcz
+               libunistring1.tcz
+            libunistring1-dev.tcz
+               libunistring1.tcz
    libmpeg2-dev.tcz
       libmpeg2.tcz
          SDL.tcz
@@ -12906,10 +12879,12 @@ vlc-dev.tcz
             libffi.tcz
             pcre21042.tcz
       libgcrypt-dev.tcz
-         libgcrypt.tcz
-            libgpg-error.tcz
+         libgcrypt-bin.tcz
+            libgcrypt.tcz
+               libgpg-error.tcz
          libgpg-error-dev.tcz
-            libgpg-error.tcz
+            libgpg-error-bin.tcz
+               libgpg-error.tcz
       glib2-dev.tcz
          glib2-python.tcz
             glib2.tcz
