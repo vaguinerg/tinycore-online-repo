@@ -1,4 +1,12 @@
 feh.tcz
+   curl.tcz
+      ca-certificates.tcz
+         openssl.tcz
+      libzstd.tcz
+   file.tcz
+      liblzma.tcz
+      bzip2-lib.tcz
+      libzstd.tcz
    gtk-update-icon-cache.tcz
       gdk-pixbuf2.tcz
          libtiff.tcz
@@ -80,21 +88,6 @@ feh.tcz
             gdk-pixbuf2-xlib.tcz
          dav1d.tcz
       hicolor-icon-theme.tcz
-   curl.tcz
-      ca-certificates.tcz
-         openssl.tcz
-      libzstd.tcz
-   file.tcz
-      liblzma.tcz
-      bzip2-lib.tcz
-      libzstd.tcz
-   libXinerama.tcz
-      libXext.tcz
-         libX11.tcz
-            libxcb.tcz
-               libXau.tcz
-               libXdmcp.tcz
-   libexif.tcz
    imlib2.tcz
       freetype.tcz
          libpng.tcz
@@ -112,8 +105,14 @@ feh.tcz
             libxcb.tcz
                libXau.tcz
                libXdmcp.tcz
-   hicolor-icon-theme.tcz
+   jpegexiforient.tcz
+   libexif.tcz
    libjpeg-turbo-bin.tcz
       libjpeg-turbo.tcz
-   jpegexiforient.tcz
+   libXinerama.tcz
+      libXext.tcz
+         libX11.tcz
+            libxcb.tcz
+               libXau.tcz
+               libXdmcp.tcz
 

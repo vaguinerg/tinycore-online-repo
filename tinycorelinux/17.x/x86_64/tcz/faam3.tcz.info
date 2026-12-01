@@ -1,0 +1,18 @@
+Title:          faam3.tcz
+Description:    Muxes, demuxes, and tags MP4/M4A/M4B containers in-place 
+Version:        3.0.1
+Author:         https://github.com/FreewareAdvancedAudio/faac/blob/master/AUTHORS        
+Original-site:  https://github.com/FreewareAdvancedAudio/faac
+Copying-policy: LGPL v 2.1 
+Size:           84K           
+Extension_by:   aus9 @linuxquestions.org
+Tags:           audio aac mp4a 
+Comments:       including H.264/H.265 video tracks
+                Dev=faac3-dev
+                   # mux ADTS into MP4
+                $ faam -i input.aac -o output.m4a 
+                   # edit tags in place     
+                $ faam tag file.m4a --title Song      
+
+Change-log:     2026/12/01 v 3.0.1 on 17x
+Current:        2026/12/01   

@@ -50875,8 +50875,7 @@
   ],
   "cracklib-dev.tcz": [
     "/usr/local/include/crack.h",
-    "/usr/local/include/packer.h",
-    "/usr/local/lib/libcrack.a"
+    "/usr/local/include/packer.h"
   ],
   "cracklib-locale.tcz": [
     "usr/local/share/locale/as/LC_MESSAGES/cracklib.mo",
@@ -50915,20 +50914,26 @@
     "usr/local/share/locale/zh_TW/LC_MESSAGES/cracklib.mo"
   ],
   "cracklib.tcz": [
-    "usr/local/lib/libcrack.so",
-    "usr/local/lib/libcrack.so.2",
-    "usr/local/lib/libcrack.so.2.8.1",
-    "usr/local/sbin/cracklib-check",
-    "usr/local/sbin/cracklib-format",
-    "usr/local/sbin/cracklib-packer",
-    "usr/local/sbin/cracklib-unpacker",
-    "usr/local/sbin/create-cracklib-dict",
-    "usr/local/share/cracklib/cracklib-small",
-    "usr/local/share/cracklib/cracklib.magic",
-    "usr/local/share/cracklib/pw_dict.hwm",
-    "usr/local/share/cracklib/pw_dict.pwd",
-    "usr/local/share/cracklib/pw_dict.pwi",
-    "usr/local/share/dict/cracklib-small"
+    "/usr/local/lib/cracklib/pw_dict.hwm",
+    "/usr/local/lib/cracklib/pw_dict.pwd",
+    "/usr/local/lib/cracklib/pw_dict.pwi",
+    "/usr/local/lib/libcrack.so",
+    "/usr/local/lib/libcrack.so.2",
+    "/usr/local/lib/libcrack.so.2.9.0",
+    "/usr/local/lib/python3.14/site-packages/_cracklib.so",
+    "/usr/local/lib/python3.14/site-packages/cracklib.py",
+    "/usr/local/lib/python3.14/site-packages/test_cracklib.py",
+    "/usr/local/sbin/cracklib-check",
+    "/usr/local/sbin/cracklib-format",
+    "/usr/local/sbin/cracklib-packer",
+    "/usr/local/sbin/cracklib-unpacker",
+    "/usr/local/sbin/cracklib-update",
+    "/usr/local/sbin/create-cracklib-dict",
+    "/usr/local/share/cracklib/cracklib-small",
+    "/usr/local/share/cracklib/cracklib.magic",
+    "/usr/local/share/dict/cracklib-extra-words",
+    "/usr/local/share/dict/cracklib-words",
+    "/usr/local/share/dict/words"
   ],
   "cryptsetup-dev.tcz": [
     "/usr/local/include/libcryptsetup.h",
@@ -96385,6 +96390,7 @@
   "gcr.tcz": [
     "/usr/local/bin/gcr-viewer",
     "/usr/local/lib/gnome-settings-daemon-3.0/gcr-prompter",
+    "/usr/local/lib/gnome-settings-daemon-3.0/gcr-ssh-agent",
     "/usr/local/lib/gnome-settings-daemon-3.0/gcr-ssh-askpass",
     "/usr/local/lib/libgck-1.so",
     "/usr/local/lib/libgck-1.so.0",
@@ -109318,6 +109324,7 @@
     "/usr/local/lib/pkcs11"
   ],
   "gnome-keyring.tcz": [
+    "/usr/local/bin/gnome-keyring",
     "/usr/local/bin/gnome-keyring-3",
     "/usr/local/bin/gnome-keyring-daemon",
     "/usr/local/etc/xdg/autostart/gnome-keyring-pkcs11.desktop",
@@ -112671,27 +112678,40 @@
     "/usr/local/bin/dirmngr",
     "/usr/local/bin/dirmngr-client",
     "/usr/local/bin/g13",
+    "/usr/local/bin/gpg",
     "/usr/local/bin/gpg-agent",
+    "/usr/local/bin/gpg-authcode-sign.sh",
+    "/usr/local/bin/gpg-card",
     "/usr/local/bin/gpg-connect-agent",
-    "/usr/local/bin/gpg2",
+    "/usr/local/bin/gpg-mail-tube",
+    "/usr/local/bin/gpg-wks-client",
+    "/usr/local/bin/gpg-wks-server",
     "/usr/local/bin/gpgconf",
-    "/usr/local/bin/gpgkey2ssh",
     "/usr/local/bin/gpgparsemail",
+    "/usr/local/bin/gpgscm",
     "/usr/local/bin/gpgsm",
-    "/usr/local/bin/gpgv2",
+    "/usr/local/bin/gpgsplit",
+    "/usr/local/bin/gpgtar",
+    "/usr/local/bin/gpgv",
     "/usr/local/bin/kbxutil",
     "/usr/local/bin/watchgnupg",
-    "/usr/local/libexec/gpg-check-pattern",
-    "/usr/local/libexec/gpg-preset-passphrase",
-    "/usr/local/libexec/gpg-protect-tool",
-    "/usr/local/libexec/scdaemon",
+    "/usr/local/lib/gnupg2/dirmngr_ldap",
+    "/usr/local/lib/gnupg2/gpg-auth",
+    "/usr/local/lib/gnupg2/gpg-check-pattern",
+    "/usr/local/lib/gnupg2/gpg-pair-tool",
+    "/usr/local/lib/gnupg2/gpg-preset-passphrase",
+    "/usr/local/lib/gnupg2/gpg-protect-tool",
+    "/usr/local/lib/gnupg2/gpg-wks-client",
+    "/usr/local/lib/gnupg2/keyboxd",
+    "/usr/local/lib/gnupg2/scdaemon",
     "/usr/local/sbin/addgnupghome",
     "/usr/local/sbin/applygnupgdefaults",
-    "/usr/local/share/gnupg/com-certs.pem",
-    "/usr/local/share/gnupg/dirmngr-conf.skel",
+    "/usr/local/sbin/g13-syshelp",
     "/usr/local/share/gnupg/distsigkey.gpg",
-    "/usr/local/share/gnupg/gpg-conf.skel",
-    "/usr/local/share/gnupg/qualified.txt"
+    "/usr/local/share/gnupg/mail-tube.de.txt",
+    "/usr/local/share/gnupg/mail-tube.txt",
+    "/usr/local/share/gnupg/wks-utils.de.txt",
+    "/usr/local/share/gnupg/wks-utils.txt"
   ],
   "gnuplot.tcz": [
     "/usr/local/bin/gnuplot",
@@ -112773,13 +112793,25 @@
     "/usr/local/lib/libgnutlsxx.so.28",
     "/usr/local/lib/libgnutlsxx.so.28.1.0"
   ],
+  "gnutls38-bin.tcz": [
+    "/usr/local/bin/certtool",
+    "/usr/local/bin/danetool",
+    "/usr/local/bin/gnutls-cli",
+    "/usr/local/bin/gnutls-cli-debug",
+    "/usr/local/bin/gnutls-serv",
+    "/usr/local/bin/ocsptool",
+    "/usr/local/bin/p11tool",
+    "/usr/local/bin/psktool"
+  ],
   "gnutls38-dev.tcz": [
     "/usr/local/include/gnutls/abstract.h",
     "/usr/local/include/gnutls/compat.h",
     "/usr/local/include/gnutls/crypto.h",
+    "/usr/local/include/gnutls/dane.h",
     "/usr/local/include/gnutls/dtls.h",
     "/usr/local/include/gnutls/gnutls.h",
     "/usr/local/include/gnutls/gnutlsxx.h",
+    "/usr/local/include/gnutls/hpke.h",
     "/usr/local/include/gnutls/ocsp.h",
     "/usr/local/include/gnutls/openpgp.h",
     "/usr/local/include/gnutls/pkcs11.h",
@@ -112792,19 +112824,16 @@
     "/usr/local/include/gnutls/urls.h",
     "/usr/local/include/gnutls/x509-ext.h",
     "/usr/local/include/gnutls/x509.h",
+    "/usr/local/lib/pkgconfig/gnutls-dane.pc",
     "/usr/local/lib/pkgconfig/gnutls.pc"
   ],
   "gnutls38.tcz": [
-    "/usr/local/bin/certtool",
-    "/usr/local/bin/gnutls-cli",
-    "/usr/local/bin/gnutls-cli-debug",
-    "/usr/local/bin/gnutls-serv",
-    "/usr/local/bin/ocsptool",
-    "/usr/local/bin/p11tool",
-    "/usr/local/bin/psktool",
+    "/usr/local/lib/libgnutls-dane.so",
+    "/usr/local/lib/libgnutls-dane.so.0",
+    "/usr/local/lib/libgnutls-dane.so.0.4.1",
     "/usr/local/lib/libgnutls.so",
     "/usr/local/lib/libgnutls.so.30",
-    "/usr/local/lib/libgnutls.so.30.37.1",
+    "/usr/local/lib/libgnutls.so.30.43.0",
     "/usr/local/lib/libgnutlsxx.so",
     "/usr/local/lib/libgnutlsxx.so.30",
     "/usr/local/lib/libgnutlsxx.so.30.0.0"
@@ -126413,6 +126442,26 @@
     "/usr/local/lib/libgpgme.so",
     "/usr/local/lib/libgpgme.so.11",
     "/usr/local/lib/libgpgme.so.11.11.0"
+  ],
+  "gpgme2-bin.tcz": [
+    "/usr/local/bin/gnupg-key-manage",
+    "/usr/local/bin/gpgme-json",
+    "/usr/local/bin/gpgme-tool"
+  ],
+  "gpgme2-dev.tcz": [
+    "/usr/local/include/gpgme.h",
+    "/usr/local/lib/pkgconfig/gpgme-glib.pc",
+    "/usr/local/lib/pkgconfig/gpgme.pc",
+    "/usr/local/share/aclocal/gpgme.m4"
+  ],
+  "gpgme2.tcz": [
+    "/usr/local/lib/libgpgme.so",
+    "/usr/local/lib/libgpgme.so.45",
+    "/usr/local/lib/libgpgme.so.45.3.1",
+    "/usr/local/share/common-lisp/source/gpgme/gpgme-grovel.lisp",
+    "/usr/local/share/common-lisp/source/gpgme/gpgme-package.lisp",
+    "/usr/local/share/common-lisp/source/gpgme/gpgme.asd",
+    "/usr/local/share/common-lisp/source/gpgme/gpgme.lisp"
   ],
   "gpicview-locale.tcz": [
     "/usr/local/share/locale/af/LC_MESSAGES/gpicview.mo",
@@ -149155,6 +149204,16 @@
     "/usr/local/lib/libassuan.so.0",
     "/usr/local/lib/libassuan.so.0.4.1"
   ],
+  "libassuan3-dev.tcz": [
+    "/usr/local/include/assuan.h",
+    "/usr/local/lib/pkgconfig/libassuan.pc",
+    "/usr/local/share/aclocal/libassuan.m4"
+  ],
+  "libassuan3.tcz": [
+    "/usr/local/lib/libassuan.so",
+    "/usr/local/lib/libassuan.so.9",
+    "/usr/local/lib/libassuan.so.9.0.2"
+  ],
   "libatomic_ops-dev.tcz": [
     "/usr/local/include/atomic_ops/ao_version.h",
     "/usr/local/include/atomic_ops/generalize-arithm.h",
@@ -153088,6 +153147,62 @@
     "/usr/local/lib/libhandy-0.0.so",
     "/usr/local/lib/libhandy-0.0.so.0"
   ],
+  "libhandy1-dev.tcz": [
+    "/usr/local/include/libhandy-1/handy.h",
+    "/usr/local/include/libhandy-1/hdy-action-row.h",
+    "/usr/local/include/libhandy-1/hdy-animation.h",
+    "/usr/local/include/libhandy-1/hdy-application-window.h",
+    "/usr/local/include/libhandy-1/hdy-avatar.h",
+    "/usr/local/include/libhandy-1/hdy-carousel-indicator-dots.h",
+    "/usr/local/include/libhandy-1/hdy-carousel-indicator-lines.h",
+    "/usr/local/include/libhandy-1/hdy-carousel.h",
+    "/usr/local/include/libhandy-1/hdy-clamp.h",
+    "/usr/local/include/libhandy-1/hdy-combo-row.h",
+    "/usr/local/include/libhandy-1/hdy-deck.h",
+    "/usr/local/include/libhandy-1/hdy-enum-value-object.h",
+    "/usr/local/include/libhandy-1/hdy-enums.h",
+    "/usr/local/include/libhandy-1/hdy-expander-row.h",
+    "/usr/local/include/libhandy-1/hdy-flap.h",
+    "/usr/local/include/libhandy-1/hdy-header-bar.h",
+    "/usr/local/include/libhandy-1/hdy-header-group.h",
+    "/usr/local/include/libhandy-1/hdy-keypad.h",
+    "/usr/local/include/libhandy-1/hdy-leaflet.h",
+    "/usr/local/include/libhandy-1/hdy-main.h",
+    "/usr/local/include/libhandy-1/hdy-navigation-direction.h",
+    "/usr/local/include/libhandy-1/hdy-preferences-group.h",
+    "/usr/local/include/libhandy-1/hdy-preferences-page.h",
+    "/usr/local/include/libhandy-1/hdy-preferences-row.h",
+    "/usr/local/include/libhandy-1/hdy-preferences-window.h",
+    "/usr/local/include/libhandy-1/hdy-search-bar.h",
+    "/usr/local/include/libhandy-1/hdy-squeezer.h",
+    "/usr/local/include/libhandy-1/hdy-status-page.h",
+    "/usr/local/include/libhandy-1/hdy-style-manager.h",
+    "/usr/local/include/libhandy-1/hdy-swipe-group.h",
+    "/usr/local/include/libhandy-1/hdy-swipe-tracker.h",
+    "/usr/local/include/libhandy-1/hdy-swipeable.h",
+    "/usr/local/include/libhandy-1/hdy-tab-bar.h",
+    "/usr/local/include/libhandy-1/hdy-tab-view.h",
+    "/usr/local/include/libhandy-1/hdy-title-bar.h",
+    "/usr/local/include/libhandy-1/hdy-types.h",
+    "/usr/local/include/libhandy-1/hdy-value-object.h",
+    "/usr/local/include/libhandy-1/hdy-version.h",
+    "/usr/local/include/libhandy-1/hdy-view-switcher-bar.h",
+    "/usr/local/include/libhandy-1/hdy-view-switcher-title.h",
+    "/usr/local/include/libhandy-1/hdy-view-switcher.h",
+    "/usr/local/include/libhandy-1/hdy-window-handle.h",
+    "/usr/local/include/libhandy-1/hdy-window.h",
+    "/usr/local/lib/pkgconfig/libhandy-1.pc",
+    "/usr/local/share/vala/vapi/libhandy-1.deps",
+    "/usr/local/share/vala/vapi/libhandy-1.vapi"
+  ],
+  "libhandy1-gir.tcz": [
+    "/usr/local/lib/girepository-1.0/Handy-1.typelib",
+    "/usr/local/share/gir-1.0/Handy-1.gir"
+  ],
+  "libhandy1.tcz": [
+    "/usr/local/lib/libhandy-1.so",
+    "/usr/local/lib/libhandy-1.so.0"
+  ],
   "libheif-bin.tcz": [
     "/usr/local/bin/heif-convert",
     "/usr/local/bin/heif-dec",
@@ -155316,6 +155431,23 @@
     "/usr/local/lib/pulseaudio/libpulsecommon-13.0.so",
     "/usr/local/lib/pulseaudio/libpulsecore-13.0.so",
     "/usr/local/lib/pulseaudio/libpulsedsp.so"
+  ],
+  "libpwquality-dev.tcz": [
+    "/usr/local/include/pwquality.h",
+    "/usr/local/lib/pkgconfig/pwquality.pc"
+  ],
+  "libpwquality.tcz": [
+    "/usr/local/bin/pwmake",
+    "/usr/local/bin/pwscore",
+    "/usr/local/etc/security/pwquality.conf",
+    "/usr/local/lib/libpwquality.so",
+    "/usr/local/lib/libpwquality.so.1",
+    "/usr/local/lib/libpwquality.so.1.0.2",
+    "/usr/local/lib/python3.14/site-packages/pwquality-1.4.5-py3.14.egg-info/PKG-INFO",
+    "/usr/local/lib/python3.14/site-packages/pwquality-1.4.5-py3.14.egg-info/SOURCES.txt",
+    "/usr/local/lib/python3.14/site-packages/pwquality-1.4.5-py3.14.egg-info/dependency_links.txt",
+    "/usr/local/lib/python3.14/site-packages/pwquality-1.4.5-py3.14.egg-info/top_level.txt",
+    "/usr/local/lib/python3.14/site-packages/pwquality.cpython-314-i386-linux-gnu.so"
   ],
   "libraw-dev.tcz": [
     "/usr/local/include/libraw/libraw.h",
@@ -285842,6 +285974,13 @@
     "/usr/local/lib/libnettle.so.6",
     "/usr/local/lib/libnettle.so.6.5"
   ],
+  "nettle39-bin.tcz": [
+    "/usr/local/bin/nettle-hash",
+    "/usr/local/bin/nettle-lfib-stream",
+    "/usr/local/bin/nettle-pbkdf2",
+    "/usr/local/bin/pkcs1-conv",
+    "/usr/local/bin/sexp-conv"
+  ],
   "nettle39-dev.tcz": [
     "/usr/local/include/nettle/aes.h",
     "/usr/local/include/nettle/arcfour.h",
@@ -285865,6 +286004,7 @@
     "/usr/local/include/nettle/curve25519.h",
     "/usr/local/include/nettle/curve448.h",
     "/usr/local/include/nettle/des.h",
+    "/usr/local/include/nettle/drbg-ctr.h",
     "/usr/local/include/nettle/dsa-compat.h",
     "/usr/local/include/nettle/dsa.h",
     "/usr/local/include/nettle/eax.h",
@@ -285919,17 +286059,12 @@
     "/usr/local/lib/pkgconfig/nettle.pc"
   ],
   "nettle39.tcz": [
-    "/usr/local/bin/nettle-hash",
-    "/usr/local/bin/nettle-lfib-stream",
-    "/usr/local/bin/nettle-pbkdf2",
-    "/usr/local/bin/pkcs1-conv",
-    "/usr/local/bin/sexp-conv",
     "/usr/local/lib/libhogweed.so",
     "/usr/local/lib/libhogweed.so.6",
-    "/usr/local/lib/libhogweed.so.6.8",
+    "/usr/local/lib/libhogweed.so.6.11",
     "/usr/local/lib/libnettle.so",
     "/usr/local/lib/libnettle.so.8",
-    "/usr/local/lib/libnettle.so.8.8"
+    "/usr/local/lib/libnettle.so.8.11"
   ],
   "network_tray.tcz": [
     "usr/local/bin/network_tray",
@@ -297880,7 +298015,10 @@
     "/usr/local/include/p11-kit-1/p11-kit/pkcs11x.h",
     "/usr/local/include/p11-kit-1/p11-kit/remote.h",
     "/usr/local/include/p11-kit-1/p11-kit/uri.h",
-    "/usr/local/lib/pkgconfig/p11-kit-1.pc"
+    "/usr/local/include/p11-kit-1/p11-kit/version.h",
+    "/usr/local/lib/pkgconfig/p11-kit-1.pc",
+    "/usr/local/share/zsh/site-functions/_p11-kit",
+    "/usr/local/share/zsh/site-functions/_trust"
   ],
   "p11-kit.tcz": [
     "/usr/local/bin/p11-kit",
@@ -297888,7 +298026,7 @@
     "/usr/local/etc/pkcs11/pkcs11.conf.example",
     "/usr/local/lib/libp11-kit.so",
     "/usr/local/lib/libp11-kit.so.0",
-    "/usr/local/lib/libp11-kit.so.0.3.0",
+    "/usr/local/lib/libp11-kit.so.0.4.12",
     "/usr/local/lib/p11-kit/p11-kit-remote",
     "/usr/local/lib/p11-kit/p11-kit-server",
     "/usr/local/lib/p11-kit/trust-extract-compat",
@@ -303755,12 +303893,21 @@
     "/usr/local/lib/pkgconfig/pilot-link.pc",
     "/usr/local/share/aclocal/pilot-link.m4"
   ],
+  "pinentry-curses.tcz": [
+    "/usr/local/bin/pinentry",
+    "/usr/local/bin/pinentry-curses",
+    "/usr/local/bin/pinentry-tty"
+  ],
   "pinentry-doc.tcz": [
     "/usr/local/share/info/pinentry.info"
   ],
   "pinentry-fltk.tcz": [
     "/usr/local/bin/pinentry-fltk",
     "/usr/local/tce.installed/pinentry-fltk"
+  ],
+  "pinentry-gnome.tcz": [
+    "/usr/local/bin/pinentry",
+    "/usr/local/bin/pinentry-gnome3"
   ],
   "pinentry-gtk-2.tcz": [
     "/usr/local/bin/pinentry-gtk-2",
@@ -363150,72 +363297,32 @@
     "/usr/local/lib/libSDL2_ttf.so"
   ],
   "seahorse.tcz": [
-    "/usr/local/share/gnome-shell/search-providers/seahorse-search-provider.ini",
-    "/usr/local/share/seahorse/icons/hicolor/48x48/status/seahorse-sign-unknown.png",
-    "/usr/local/share/seahorse/icons/hicolor/48x48/status/seahorse-sign-ok.png",
-    "/usr/local/share/seahorse/icons/hicolor/48x48/status/seahorse-sign-bad.png",
-    "/usr/local/share/seahorse/icons/hicolor/48x48/status/seahorse-sign.png",
-    "/usr/local/share/seahorse/icons/hicolor/48x48/apps/seahorse-person.png",
-    "/usr/local/share/seahorse/icons/hicolor/48x48/apps/seahorse-key-ssh.png",
-    "/usr/local/share/seahorse/icons/hicolor/48x48/apps/seahorse-key-personal.png",
-    "/usr/local/share/seahorse/icons/hicolor/48x48/apps/seahorse-key.png",
-    "/usr/local/share/seahorse/icons/hicolor/22x22/status/seahorse-sign-ok.png",
-    "/usr/local/share/seahorse/icons/hicolor/22x22/status/seahorse-sign-bad.png",
-    "/usr/local/share/seahorse/icons/hicolor/22x22/status/seahorse-sign.png",
-    "/usr/local/share/seahorse/icons/hicolor/22x22/apps/seahorse-person.png",
-    "/usr/local/share/seahorse/icons/hicolor/22x22/apps/seahorse-key-ssh.png",
-    "/usr/local/share/seahorse/icons/hicolor/22x22/apps/seahorse-key-personal.png",
-    "/usr/local/share/seahorse/icons/hicolor/22x22/apps/seahorse-key.png",
-    "/usr/local/share/seahorse/ui/seahorse-generate-select.xml",
-    "/usr/local/share/seahorse/ui/seahorse-change-passphrase.xml",
-    "/usr/local/share/seahorse/ui/seahorse-key-manager.xml",
-    "/usr/local/share/seahorse/ui/seahorse-key-manager.ui",
-    "/usr/local/share/seahorse/ui/seahorse-ssh-upload.xml",
-    "/usr/local/share/seahorse/ui/seahorse-ssh-generate.xml",
-    "/usr/local/share/seahorse/ui/seahorse-ssh-key-properties.xml",
-    "/usr/local/share/seahorse/ui/seahorse-pkcs11-request.xml",
-    "/usr/local/share/seahorse/ui/seahorse-pkcs11-generate.xml",
-    "/usr/local/share/seahorse/ui/seahorse-signer.xml",
-    "/usr/local/share/seahorse/ui/seahorse-sign.xml",
-    "/usr/local/share/seahorse/ui/seahorse-revoke.xml",
-    "/usr/local/share/seahorse/ui/seahorse-pgp-generate.xml",
-    "/usr/local/share/seahorse/ui/seahorse-pgp-private-key-properties.xml",
-    "/usr/local/share/seahorse/ui/seahorse-pgp-public-key-properties.xml",
-    "/usr/local/share/seahorse/ui/seahorse-keyserver-sync.xml",
-    "/usr/local/share/seahorse/ui/seahorse-keyserver-results.xml",
-    "/usr/local/share/seahorse/ui/seahorse-keyserver-results.ui",
-    "/usr/local/share/seahorse/ui/seahorse-keyserver-search.xml",
-    "/usr/local/share/seahorse/ui/seahorse-expires.xml",
-    "/usr/local/share/seahorse/ui/seahorse-add-uid.xml",
-    "/usr/local/share/seahorse/ui/seahorse-add-subkey.xml",
-    "/usr/local/share/seahorse/ui/seahorse-gkr-keyring.xml",
-    "/usr/local/share/seahorse/ui/seahorse-gkr-item-properties.xml",
-    "/usr/local/share/seahorse/ui/seahorse-gkr-add-item.xml",
-    "/usr/local/share/seahorse/ui/seahorse-add-keyring.xml",
-    "/usr/local/share/seahorse/ui/seahorse.css",
-    "/usr/local/share/seahorse/ui/seahorse-progress.xml",
-    "/usr/local/share/seahorse/ui/seahorse-add-keyserver.xml",
-    "/usr/local/share/seahorse/ui/seahorse-prefs.xml",
-    "/usr/local/share/dbus-1/services/org.gnome.seahorse.Application.service",
-    "/usr/local/share/glib-2.0/schemas/org.gnome.seahorse.window.gschema.xml",
-    "/usr/local/share/glib-2.0/schemas/org.gnome.seahorse.manager.gschema.xml",
-    "/usr/local/share/glib-2.0/schemas/org.gnome.seahorse.gschema.xml",
-    "/usr/local/share/icons/hicolor/48x48/apps/seahorse-preferences.png",
-    "/usr/local/share/icons/hicolor/48x48/apps/seahorse.png",
-    "/usr/local/share/icons/hicolor/32x32/apps/seahorse-preferences.png",
-    "/usr/local/share/icons/hicolor/32x32/apps/seahorse.png",
-    "/usr/local/share/icons/hicolor/256x256/apps/seahorse.png",
-    "/usr/local/share/icons/hicolor/24x24/apps/seahorse-preferences.png",
-    "/usr/local/share/icons/hicolor/24x24/apps/seahorse.png",
-    "/usr/local/share/icons/hicolor/22x22/apps/seahorse-preferences.png",
-    "/usr/local/share/icons/hicolor/22x22/apps/seahorse.png",
-    "/usr/local/share/icons/hicolor/16x16/apps/seahorse-preferences.png",
-    "/usr/local/share/icons/hicolor/16x16/apps/seahorse.png",
-    "/usr/local/share/applications/seahorse.desktop",
     "/usr/local/bin/seahorse",
-    "/usr/local/lib/seahorse/seahorse-ssh-askpass",
+    "/usr/local/lib/seahorse/ssh-askpass",
     "/usr/local/lib/seahorse/xloadimage",
-    "/usr/local/share/pixmaps/seahorse.png",
+    "/usr/local/share/applications/seahorse.desktop",
+    "/usr/local/share/dbus-1/services/org.gnome.seahorse.Application.service",
+    "/usr/local/share/glib-2.0/schemas/org.gnome.seahorse.gschema.xml",
+    "/usr/local/share/glib-2.0/schemas/org.gnome.seahorse.manager.gschema.xml",
+    "/usr/local/share/glib-2.0/schemas/org.gnome.seahorse.window.gschema.xml",
+    "/usr/local/share/gnome-shell/search-providers/seahorse-search-provider.ini",
+    "/usr/local/share/icons/hicolor/scalable/apps/org.gnome.seahorse.Application.svg",
+    "/usr/local/share/icons/hicolor/symbolic/apps/org.gnome.seahorse.Application.svg",
+    "/usr/local/share/metainfo/org.gnome.seahorse.Application.appdata.xml",
+    "/usr/local/share/pixmaps/org.gnome.seahorse.Application.png",
+    "/usr/local/share/seahorse/icons/hicolor/22x22/apps/seahorse-key-personal.png",
+    "/usr/local/share/seahorse/icons/hicolor/22x22/apps/seahorse-key-ssh.png",
+    "/usr/local/share/seahorse/icons/hicolor/22x22/apps/seahorse-key.png",
+    "/usr/local/share/seahorse/icons/hicolor/22x22/status/seahorse-sign-bad.png",
+    "/usr/local/share/seahorse/icons/hicolor/22x22/status/seahorse-sign-ok.png",
+    "/usr/local/share/seahorse/icons/hicolor/22x22/status/seahorse-sign.png",
+    "/usr/local/share/seahorse/icons/hicolor/48x48/apps/seahorse-key-personal.png",
+    "/usr/local/share/seahorse/icons/hicolor/48x48/apps/seahorse-key-ssh.png",
+    "/usr/local/share/seahorse/icons/hicolor/48x48/apps/seahorse-key.png",
+    "/usr/local/share/seahorse/icons/hicolor/48x48/status/seahorse-sign-bad.png",
+    "/usr/local/share/seahorse/icons/hicolor/48x48/status/seahorse-sign-ok.png",
+    "/usr/local/share/seahorse/icons/hicolor/48x48/status/seahorse-sign-unknown.png",
+    "/usr/local/share/seahorse/icons/hicolor/48x48/status/seahorse-sign.png",
     "/usr/local/tce.installed/seahorse"
   ],
   "seamonkey-2.53.5.1.tcz": [
@@ -374946,6 +375053,22 @@
     "/usr/local/share/uim/yahoo-jp.scm",
     "/usr/local/share/uim/zaurus.scm",
     "/usr/local/tce.installed/uim"
+  ],
+  "unbound-dev.tcz": [
+    "/usr/local/include/unbound.h",
+    "/usr/local/lib/pkgconfig/libunbound.pc"
+  ],
+  "unbound.tcz": [
+    "/usr/local/etc/unbound/unbound.conf",
+    "/usr/local/lib/libunbound.so",
+    "/usr/local/lib/libunbound.so.8",
+    "/usr/local/lib/libunbound.so.8.1.41",
+    "/usr/local/sbin/unbound",
+    "/usr/local/sbin/unbound-anchor",
+    "/usr/local/sbin/unbound-checkconf",
+    "/usr/local/sbin/unbound-control",
+    "/usr/local/sbin/unbound-control-setup",
+    "/usr/local/sbin/unbound-host"
   ],
   "unifont-bin.tcz": [
     "/usr/local/bin/bdf2psf",

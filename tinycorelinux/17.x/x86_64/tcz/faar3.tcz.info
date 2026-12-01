@@ -1,0 +1,16 @@
+Title:          faar3.tcz
+Description:    Resamples WAV/PCM streams with adjustable quality tiers 
+Version:        3.0.1
+Author:         https://github.com/FreewareAdvancedAudio/faac/blob/master/AUTHORS        
+Original-site:  https://github.com/FreewareAdvancedAudio/faac
+Copying-policy: LGPL v 2.1 
+Size:           48K           
+Extension_by:   aus9 @linuxquestions.org
+Tags:           audio aac wav pcm
+Comments:       and optional PCM dithering.
+                Dev=faac3-dev
+                   # resample to 48 kHz
+                $ faar -r 48000 input.wav output.wav  
+
+Change-log:     2026/12/01 v 3.0.1 on 17x
+Current:        2026/12/01   

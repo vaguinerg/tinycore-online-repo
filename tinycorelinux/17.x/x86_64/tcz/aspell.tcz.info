@@ -1,16 +1,15 @@
 Title:          aspell.tcz
 Description:    spell checker
-Version:        0.60.6.1
+Version:        0.60.8.3
 Author:         Aspell Team
 Original-site:  https://ftp.gnu.org/gnu/aspell
 Copying-policy: LGPL v 2.1
-Size:           668K
+Size:           660K
 Extension_by:   aus9 @linuxquestions.org
 Tags:           spell check
 Comments:       interactive spell checking program and library
                 
-                Upgraders - please change your boot list as below
-                We now have some non-EN dictionary TCEs
+                We have some non-EN dictionary TCEs
                 Choose your dictionary and IT has a dep of this TCE
                 aspell-en depends on aspell.tcz
                 aspell-es depends on aspell-locale which depends on aspell.tcz 
@@ -22,4 +21,5 @@ Comments:       interactive spell checking program and library
 Change-log:     2013/12/16 v 0.60.6.1 (Juanito)
                 2018/11/12 recompiled against ncursesw
                 2019/01/02 patched and recompiled on 10.x
-Current:        2024/10/26 v 0.60.8.1 (aus9) 
+                2024/10/26 v 0.60.8.1 (aus9) 
+Current:        2026/11/30 v 0.60.8.3         

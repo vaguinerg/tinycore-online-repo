@@ -1,0 +1,17 @@
+Title:          faac3.tcz
+Description:    convert WAV/PCM to AAC (ADTS or MP4/M4A) 
+Version:        3.0.1
+Author:         https://github.com/FreewareAdvancedAudio/faac/blob/master/AUTHORS        
+Original-site:  https://github.com/FreewareAdvancedAudio/faac
+Copying-policy: LGPL v 2.1 
+Size:           76K           
+Extension_by:   aus9 @linuxquestions.org
+Tags:           audio aac wav pcm m4a encoder decoder
+Comments:       with automatic gapless metadata injection.
+                   # convert  PCM to AAC in MP4
+                $ faac input.wav -o output.m4a 
+
+                Conflicts with faac.          
+
+Change-log:     2026/12/01 v 3.0.1 on 17x
+Current:        2026/12/01   

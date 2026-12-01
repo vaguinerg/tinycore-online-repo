@@ -1,12 +1,13 @@
 Title:          feh.tcz
 Description:    libX image viewer 
-Version:        3.10.2
+Version:        3.13.1
 Author:         feh team 
 Original-site:  http://feh.finalrewind.org/
 Copying-policy: accompanied
-Size:           144K          
+Size:           456K          
 Extension_by:   aus9 @ linuxquestions.org
-Tags:           image viewer gif png jpeg tiff webp
+Tags:           image viewer bmp gif ico jpeg 
+                png pnm tga tiff webp xpm
 Comments:       x11 image viewer aimed mostly at terminal users
                 online help https://man.finalrewind.org/1/feh/
                 feh can view online images,  example
@@ -15,11 +16,10 @@ Comments:       x11 image viewer aimed mostly at terminal users
                 slideshow is the default mode so run feh in your
                 photo/pictures dir without any switch. 
                 wbar feh icon will bork unless you have an image
-                in your home dir
+                in your home dir. Press Escape key to exit viewer
 
-                Images not supported .jp2 .svg 
                 Optional dependencies:
-                giflib7 for .gif (shows first animation)  
+                giflib7 for .gif (shows first animation) 
                 libwebp1 for .webp 
             
 Change-log:     2015/09/01 first version
@@ -27,5 +27,5 @@ Change-log:     2015/09/01 first version
                 2018/09/06 v 2.13.1 -> 2.27.1 (aus9) 
                 2020/04/19 v 3.4 + gtk2 dep for icon cache updates
                 2023/03/13 v 3.9.1  on 14x add webp support
-Current:        2023/03/14 v 3.10.2 on 15x
- 
+                2023/03/14 v 3.10.2 on 15x
+Current:        2026/11/27 v 3.13.1 on 17x test more samples from imlib2   
